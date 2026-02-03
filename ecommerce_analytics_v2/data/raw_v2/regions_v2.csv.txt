@@ -1,0 +1,6 @@
+state,region
+NY,North America
+CA,North America
+ON,North America
+NSW,Australia
+,Europe

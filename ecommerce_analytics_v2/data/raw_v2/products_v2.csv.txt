@@ -1,0 +1,11 @@
+product_id,product_name,category,subcategory,cost_price,selling_price
+P001,Wireless Mouse,Electronics,Accessories,10,25
+P002,Laptop Backpack,Accessories,Bags,18,45
+P003,Bluetooth Headphones,Electronics,Audio,35,80
+P004,Smartphone Stand,Electronics,Accessories,5,15
+P005,Mechanical Keyboard,Electronics,Accessories,40,95
+P006,Running Shoes,Fashion,Footwear,30,75
+P007,Men T-Shirt,Fashion,Clothing,8,20
+P008,Women Handbag,Fashion,Accessories,25,65
+P009,Coffee Maker,Home Appliances,Kitchen,45,120
+P010,Air Fryer,Home Appliances,Kitchen,60,150

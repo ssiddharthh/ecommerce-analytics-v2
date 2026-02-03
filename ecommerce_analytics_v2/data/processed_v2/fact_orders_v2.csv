@@ -1,0 +1,16 @@
+order_id,order_date,customer_id,product_id,quantity,discount,payment_mode,product_name,category,subcategory,cost_price,selling_price,revenue,cost,profit,profit_margin,order_month,order_year,customer_name,email,city,state,country,signup_date,region
+O1001,2023-01-08,C001,P001,2,0.1,Credit Card,Wireless Mouse,Electronics,Accessories,10,25,45.0,20,25.0,0.5555555555555556,1,2023,John Smith,john.smith@gmail.com,New York,NY,USA,2023-01-15,North America
+O1002,,C002,P003,1,0.05,PayPal,Bluetooth Headphones,Electronics,Audio,35,80,76.0,35,41.0,0.5394736842105263,0,0,Emma Johnson,emma.johnson@gmail.com,Los Angeles,CA,USA,2023-03-22,North America
+O1003,,C003,P006,3,0.0,Debit Card,Running Shoes,Fashion,Footwear,30,75,225.0,90,135.0,0.6,0,0,Liam Brown,liam.brown@gmail.com,London,,UK,2022-11-10,Unknown
+O1004,2023-06-08,C004,P009,1,0.0,Credit Card,Coffee Maker,Home Appliances,Kitchen,45,120,120.0,45,75.0,0.625,6,2023,Olivia Martin,olivia.martin@gmail.com,Paris,,France,2023-02-05,Unknown
+O1005,2023-07-08,C005,P002,2,0.15,UPI,Laptop Backpack,Accessories,Bags,18,45,76.5,36,40.5,0.5294117647058824,7,2023,Noah Wilson,noah.wilson@gmail.com,Sydney,NSW,Australia,2023-06-18,Australia
+O1006,2023-08-08,C006,P010,1,0.1,Credit Card,Air Fryer,Home Appliances,Kitchen,60,150,135.0,60,75.0,0.5555555555555556,8,2023,Ava Taylor,ava.taylor@gmail.com,Toronto,ON,Canada,2022-12-02,North America
+O1007,2023-09-08,C007,P004,1,0.05,Debit Card,Smartphone Stand,Electronics,Accessories,5,15,14.25,5,9.25,0.6491228070175439,9,2023,William Anderson,will.anderson@gmail.com,Berlin,,Germany,2023-04-09,Unknown
+O1008,2023-10-08,C008,P007,4,0.2,PayPal,Men T-Shirt,Fashion,Clothing,8,20,64.0,32,32.0,0.5,10,2023,Sophia Thomas,sophia.thomas@gmail.com,Madrid,,Spain,2023-05-14,Unknown
+O1009,2023-11-08,C009,P005,1,0.0,Credit Card,Mechanical Keyboard,Electronics,Accessories,40,95,95.0,40,55.0,0.5789473684210527,11,2023,James Lee,james.lee@gmail.com,Seoul,,South Korea,2023-07-01,Unknown
+O1010,2023-12-08,C010,P008,2,0.1,Credit Card,Women Handbag,Fashion,Accessories,25,65,117.0,50,67.0,0.5726495726495726,12,2023,Isabella Garcia,isabella.garcia@gmail.com,Mexico City,,Mexico,2023-08-11,Unknown
+O1011,2023-01-09,C001,P003,1,0.05,UPI,Bluetooth Headphones,Electronics,Audio,35,80,76.0,35,41.0,0.5394736842105263,1,2023,John Smith,john.smith@gmail.com,New York,NY,USA,2023-01-15,North America
+O1012,2023-02-09,C002,P006,2,0.1,Debit Card,Running Shoes,Fashion,Footwear,30,75,135.0,60,75.0,0.5555555555555556,2,2023,Emma Johnson,emma.johnson@gmail.com,Los Angeles,CA,USA,2023-03-22,North America
+O1013,2023-03-09,C003,P001,1,0.0,Credit Card,Wireless Mouse,Electronics,Accessories,10,25,25.0,10,15.0,0.6,3,2023,Liam Brown,liam.brown@gmail.com,London,,UK,2022-11-10,Unknown
+O1014,2023-04-09,C004,P010,1,0.2,PayPal,Air Fryer,Home Appliances,Kitchen,60,150,120.0,60,60.0,0.5,4,2023,Olivia Martin,olivia.martin@gmail.com,Paris,,France,2023-02-05,Unknown
+O1015,2023-05-09,C005,P009,1,0.0,Credit Card,Coffee Maker,Home Appliances,Kitchen,45,120,120.0,45,75.0,0.625,5,2023,Noah Wilson,noah.wilson@gmail.com,Sydney,NSW,Australia,2023-06-18,Australia
